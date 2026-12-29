@@ -24,6 +24,7 @@ The full setup already includes all v1.0.2 changes.
 2. Download and run [TPF4_40464_Update_v1.0.2.exe](https://github.com/Duke7111/TPF4/releases/latest/download/TPF4_40464_Update_v1.0.2.exe).
 3. Existing installations are detected automatically. Manual folder selection is available.
 4. Profiles, settings and saved games remain unchanged. No intermediate update or reinstallation is required.
+5. This cumulative update supports automatic German and English language detection: German is used on German Windows installations, and English is used on all other Windows installations.
 
 ## Improvements and fixes
 
