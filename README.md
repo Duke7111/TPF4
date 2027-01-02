@@ -15,28 +15,6 @@ Whether you enjoy building detailed railways, running busy ports or competing wi
 - An SSD and a processor with AVX2 support
 - A compatible NVIDIA RTX graphics card for optional frame generation
 
-## Videos
-
-### Transport Fever 3 Expansion (TF4) — Overview
-
-[Watch the TF4 overview on YouTube](https://www.youtube.com/watch?v=2ycf-5eYGfU)
-
-### Transport Fever 3 Expansion — English Overview
-
-[Watch the English introduction on YouTube](https://www.youtube.com/watch?v=vYxSBMm0TeM)
-
-### Playable First-Person Mode — Part 1
-
-[Watch first-person gameplay — Part 1 on YouTube](https://www.youtube.com/watch?v=dFjF9svdHVU)
-
-### Playable First-Person Mode — Part 2
-
-[Watch first-person gameplay — Part 2 on YouTube](https://www.youtube.com/watch?v=YTZbuNv9CpY)
-
-### DEM Map Editor — Real-World Terrain
-
-[Watch the map editor demonstration on YouTube](https://www.youtube.com/watch?v=HjLLOEUX_7E)
-
 ## 🌊 Highlight — Real flowing rivers
 
 - Rivers flow downhill from the mountains to the sea instead of staying at sea level.
@@ -140,6 +118,28 @@ Whether you enjoy building detailed railways, running busy ports or competing wi
 - Play in English or German.
 - Translate TF4 into other languages using a text file.
 
+## Videos
+
+### Transport Fever 3 Expansion (TF4) — Overview
+
+[Watch the TF4 overview on YouTube](https://www.youtube.com/watch?v=2ycf-5eYGfU)
+
+### Transport Fever 3 Expansion — English Overview
+
+[Watch the English introduction on YouTube](https://www.youtube.com/watch?v=vYxSBMm0TeM)
+
+### Playable First-Person Mode — Part 1
+
+[Watch first-person gameplay — Part 1 on YouTube](https://www.youtube.com/watch?v=dFjF9svdHVU)
+
+### Playable First-Person Mode — Part 2
+
+[Watch first-person gameplay — Part 2 on YouTube](https://www.youtube.com/watch?v=YTZbuNv9CpY)
+
+### DEM Map Editor — Real-World Terrain
+
+[Watch the map editor demonstration on YouTube](https://www.youtube.com/watch?v=HjLLOEUX_7E)
+
 ## Installation
 
 ### New users — Full setup
@@ -179,3 +179,4 @@ The full setup already includes all v1.0.5 improvements. No additional update is
 - [v1.0.2](https://github.com/Duke7111/TPF4/releases/tag/v1.0.2)
 - [v1.0.1](https://github.com/Duke7111/TPF4/releases/tag/v1.0.1)
 - [v1.0](https://github.com/Duke7111/TPF4/releases/tag/v1.0)
+
