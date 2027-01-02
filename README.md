@@ -145,35 +145,35 @@ Whether you enjoy building detailed railways, running busy ports or competing wi
 ### New users — Full setup
 
 1. Back up your Transport Fever 3 saves before installing.
-2. Download [TPF4_40464_Setup_v1.0.5.7z.001](https://github.com/Duke7111/TPF4/releases/latest/download/TPF4_40464_Setup_v1.0.5.7z.001) and [TPF4_40464_Setup_v1.0.5.7z.002](https://github.com/Duke7111/TPF4/releases/latest/download/TPF4_40464_Setup_v1.0.5.7z.002).
+2. Download [TPF4_40464_Setup_v1.0.6.7z.001](https://github.com/Duke7111/TPF4/releases/latest/download/TPF4_40464_Setup_v1.0.6.7z.001) and [TPF4_40464_Setup_v1.0.6.7z.002](https://github.com/Duke7111/TPF4/releases/latest/download/TPF4_40464_Setup_v1.0.6.7z.002).
 3. Save both archive parts in the same folder.
 4. Use 7-Zip to extract `.001`. The second part will be processed automatically.
 5. Run `TPF4_40464.exe` and select your Transport Fever 3 folder. Follow the setup instructions.
 6. Start the game with the new TF4 shortcut.
 
-The full setup already includes all v1.0.5 improvements. No additional update is required.
+The full setup already includes all v1.0.6 improvements. No additional update is required.
 
 ### Existing users — Cumulative update
 
 1. Close the game and Map Workshop before updating.
-2. Download and run [TPF4_40464_Update_v1.0.5.exe](https://github.com/Duke7111/TPF4/releases/latest/download/TPF4_40464_Update_v1.0.5.exe).
-3. This updater is compatible with all versions from v1.0 to v1.0.4. No intermediate updates are required.
-4. Approximately 600 MB of free disk space is required.
+2. Download and run [TPF4_40464_Update_v1.0.6.exe](https://github.com/Duke7111/TPF4/releases/latest/download/TPF4_40464_Update_v1.0.6.exe).
+3. This updater is compatible with v1.0 through v1.0.5. No intermediate updates are required.
+4. Approximately 1.5 GB of free disk space is required on the installation drive.
 5. Automatic installation detection and manual folder selection are supported.
 6. German and English interfaces are available.
-7. Profiles, saved games and personal plugins are kept. Save existing games under a new name after updating.
+7. Profiles, saved games and personal plugins are kept. A customized `ki.json` is saved as `ki_eigene.json` before new defaults are installed; if that name is taken, a numbered backup is created. Save existing games under a new name after updating.
 
-## Improvements and fixes in v1.0.5
+## What's new in v1.0.6
 
-- Correct wheel positioning on canted tracks, including electric, diesel, steam and wagon vehicles.
-- Improved bogie alignment in curves, including long and multi-part vehicles.
-- Automatic pantograph height compensation on canted curves.
-- Improved compatibility with modded vehicles and recognised pantographs from 260 mods.
-- Fixes for longitudinal or horizontal tilting issues on several locomotives and light rail vehicles.
+- AI companies plan routes and build roads, bridges and railways independently.
+- Towns grow only when they are well supplied.
+- Available loans depend on capital and profit.
+- The expansion adds seasons and weather, new industries, power plants, power lines and stations.
 - Previous improvements remain included.
 
 ## Previous releases
 
+- [v1.0.5](https://github.com/Duke7111/TPF4/releases/tag/v1.0.5)
 - [v1.0.4](https://github.com/Duke7111/TPF4/releases/tag/v1.0.4)
 - [v1.0.3](https://github.com/Duke7111/TPF4/releases/tag/v1.0.3)
 - [v1.0.2](https://github.com/Duke7111/TPF4/releases/tag/v1.0.2)
